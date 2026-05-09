@@ -1,0 +1,5 @@
+venv/
+organizer.log
+__pycache__/
+*.pyc
+.vscode/
